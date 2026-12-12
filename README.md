@@ -1,49 +1,143 @@
+<!--
+GitHub Profile README — Draft
+Before publishing, replace every placeholder:
+- YOUR_NAME
+- YOUR_GITHUB_USERNAME
+- YOUR_RESUME_URL
+- YOUR_EMAIL
+- YOUR_LINKEDIN_URL
+- YOUR_WEBSITE_URL (optional)
+- PROJECT_ONE_NAME / PROJECT_ONE_URL / PROJECT_ONE_DESCRIPTION
+- PROJECT_TWO_NAME / PROJECT_TWO_URL / PROJECT_TWO_DESCRIPTION
+- PROJECT_THREE_NAME / PROJECT_THREE_URL / PROJECT_THREE_DESCRIPTION
+
+Keep this file as README.md inside the repository whose name exactly matches your GitHub username.
+-->
+
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1D4ED8,100:6D28D9&height=190&section=header&text=Dana%20Rahnama&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Front-End%20Developer&descAlignY=60&descSize=18"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1D4ED8,100:6D28D9&height=220&section=header&text=Front-End%20Developer&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=React%20%7C%20Next.js%20%7C%20Flutter&descSize=18&descAlignY=60"
     width="100%"
-    alt="Dana Rahnama — Front-End Developer"
+    alt="Front-End Developer — React, Next.js and Flutter"
   />
-</div><h3 align="center">Building clean, responsive, and maintainable web experiences.</h3><p align="center">
-  <a href="https://github.com/DanaRahnama">
-    <img src="https://img.shields.io/badge/GitHub-DanaRahnama-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Front--End%20Development-1D4ED8?style=for-the-badge" alt="Front-End Development" />
-  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-6D28D9?style=for-the-badge" alt="2+ years of professional experience" />
-</p>About Me
-I'm a Front-End Developer with 2+ years of professional experience building web interfaces for enterprise applications.
 
-My primary focus is the JavaScript and TypeScript ecosystem, especially React and Next.js. I've worked on enterprise project management and organizational platforms, where I focus on turning complex requirements into clear, reliable, and user-friendly interfaces.
+  <h1>Hi, I'm Dana 👋</h1>
+  <h3>Front-End Developer</h3>
 
-I enjoy building reusable components, designing complex forms and workflows, integrating APIs, and writing maintainable front-end code. I also have a background in Dart and Flutter, which gives me experience across both web and mobile development.
-Tech Stack
-Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,dart&theme=dark" alt="JavaScript, TypeScript, Dart" />
-</p>Front-End Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs&theme=dark" alt="React, Next.js" />
-</p>Mobile Development
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" />
-</p>Web & Styling
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap&theme=dark" alt="HTML, CSS, Tailwind CSS, Bootstrap" />
-</p>What I Do
-- Build responsive, user-friendly interfaces for web applications.
-- Develop reusable, component-based UI with React.
-- Design and implement complex forms and data-driven workflows.
-- Integrate front-end applications with APIs.
-- Focus on clean structure, maintainability, and consistent UI experiences.
-Connect With Me
-<p>
-  <a href="https://github.com/DanaRahnama">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20me-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p><div align="center">
+  <p>
+    I build modern, responsive interfaces with React and Next.js, and also work with Flutter.
+  </p>
+
+  <p>
+    <a href="https://drive.google.com/file/d/1fa0YFKrYWnjGbc7MMZE5ELlHibUueBPf/view?usp=sharing">
+      <img src="https://img.shields.io/badge/Resume-View%20Online-6C63FF?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View my resume" />
+    </a>
+  </p>
+</div>
+
+---
+
+### About Me
+
+I'm a Front-End Developer who enjoys turning ideas and real-world requirements into intuitive, responsive, and engaging web experiences. My main focus is the JavaScript and React ecosystem, where I work with JavaScript, TypeScript, React, and Next.js to build modern user interfaces. I also use tools like Tailwind CSS, Bootstrap, and Material UI to create consistent and user-friendly designs.
+I started my development journey with Dart and Flutter, which gave me a foundation in building cross-platform applications and shaped the way I approach user interfaces. I'm always looking to improve my skills, explore better development practices, and write clean, maintainable code while creating products that are both useful and enjoyable to use.
+
+---
+
+### Tech Stack
+
+<h3 align="center">Languages & Markup</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart,js,ts,html,css&theme=dark" alt="Dart, JavaScript, TypeScript, HTML and CSS" />
+</p>
+
+
+<h3 align="center">Frameworks & UI</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,tailwind,bootstrap,materialui&theme=dark" alt="Flutter, React, Next.js, Tailwind CSS, Bootstrap and Material UI" />
+</p>
+
+<!-- --- -->
+
+<!-- ## 🚀 Featured Projects -->
+
+<!-- Replace the three project placeholders below with real repositories and short descriptions. -->
+
+<!-- <table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">PROJECT_ONE_NAME</h3>
+      <p align="center">PROJECT_ONE_DESCRIPTION</p>
+      <p align="center">
+        <a href="PROJECT_ONE_URL">View project →</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">PROJECT_TWO_NAME</h3>
+      <p align="center">PROJECT_TWO_DESCRIPTION</p>
+      <p align="center">
+        <a href="PROJECT_TWO_URL">View project →</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">PROJECT_THREE_NAME</h3>
+      <p align="center">PROJECT_THREE_DESCRIPTION</p>
+      <p align="center">
+        <a href="PROJECT_THREE_URL">View project →</a>
+      </p>
+    </td>
+  </tr>
+</table> -->
+
+---
+
+### GitHub Stats
+
+<div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:1D4ED8,100:0B1F3A&height=100&section=footer"
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=danarahnama&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight"
+    alt="GitHub stats"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=danarahnama&layout=compact&hide_border=true&theme=tokyonight"
+    alt="Top languages"
+  />
+  <br />
+  <img
+    src="https://streak-stats.demolab.com?user=danarahnama&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</div>
+
+---
+
+### Let's Connect
+
+<div align="center">
+  <a href="https://github.com/DanaRahnama">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:danarahnama8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <!-- Optional: add your personal website or portfolio link here. -->
+</div>
+
+<p align="center">
+  <sub>Thanks for stopping by! ✨</sub>
+</p>
+
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1D4ED8,100:6D28D9&height=100&section=footer"
     width="100%"
-    alt=""
+    alt="Thanks for visiting"
   />
 </div>
